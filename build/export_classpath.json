@@ -1,0 +1,14 @@
+{
+  "projectPath": ":",
+  "classpaths": {
+    "test": [
+      "/data/data/com.termux/files/home/sodium2/build/classes/java/test",
+      "/data/data/com.termux/files/home/sodium2/build/resources/test"
+    ],
+    "main": [
+      "/data/data/com.termux/files/home/sodium2/build/classes/java/main",
+      "/data/data/com.termux/files/home/sodium2/build/resources/main",
+      "/data/data/com.termux/files/home/sodium2/build/devlibs/sodium2-2.0.0-dev.jar"
+    ]
+  }
+}

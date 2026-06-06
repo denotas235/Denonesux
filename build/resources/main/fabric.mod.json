@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "sodium2",
+  "version": "2.0.0",
+  "name": "Sodium 2.0",
+  "description": "Chunk renderer reescrito com extensões Mali/ARM.",
+  "authors": ["Denotas / Engenharia Sonora"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.denotas.sodium2.Sodium2Mod"]
+  },
+  "mixins": ["sodium2.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

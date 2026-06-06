@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.denotas.sodium2.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "sodium2.refmap.json",
+  "client": [
+    "MixinLevelRenderer",
+    "MixinSectionRenderDispatcher",
+    "MixinGameRenderer"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
